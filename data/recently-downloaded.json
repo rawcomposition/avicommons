@@ -1,74 +1,74 @@
 [
   {
-    "code": "bkhtan2",
-    "name": "Black-hooded Tanager",
-    "sciName": "Stilpnia whitelyi",
-    "license": "cc-by-nc",
-    "key": "595295209",
-    "author": "Arnaud Aury",
-    "downloadedAt": "2026-03-16T21:36:35.318Z"
+    "code": "evegro",
+    "name": "Evening Grosbeak",
+    "sciName": "Hesperiphona vespertina",
+    "license": "CC BY-NC 4.0",
+    "key": "4xE7wJmCeIQNIv0s",
+    "author": "Josh Davidson",
+    "downloadedAt": "2026-08-27T18:36:22.827Z"
   },
   {
-    "code": "manwar1",
-    "name": "Mangrove Yellow Warbler",
-    "sciName": "Setophaga petechia",
-    "license": "cc0",
-    "key": "506546093",
-    "author": "Adam Jackson",
-    "downloadedAt": "2026-03-16T21:36:34.987Z"
+    "code": "nigpar2",
+    "name": "Night Parrot",
+    "sciName": "Pezoporus occidentalis",
+    "license": "CC0 1.0",
+    "key": "3nuci1hR4qRpNlBI",
+    "author": "Richard Fuller",
+    "downloadedAt": "2026-08-27T18:36:22.665Z"
   },
   {
-    "code": "yelwar1",
-    "name": "Northern Yellow Warbler",
-    "sciName": "Setophaga aestiva",
-    "license": "cc-by-nc",
-    "key": "481360240",
-    "author": "Ian Campbell",
-    "downloadedAt": "2026-03-16T21:36:34.628Z"
+    "code": "azrpar8",
+    "name": "Blue-backed Parrot",
+    "sciName": "Tanygnathus everetti",
+    "license": "CC BY-NC 4.0",
+    "key": "W4zIwWcQqhybJSdW",
+    "author": "Louis Bevier",
+    "downloadedAt": "2026-08-27T18:36:22.519Z"
   },
   {
-    "code": "yebbru2",
-    "name": "Yellow-breasted Brushfinch",
-    "sciName": "Atlapetes latinuchus",
-    "license": "cc-by-nc",
-    "key": "358964910",
-    "author": "David Martin",
-    "downloadedAt": "2026-03-16T21:36:34.300Z"
+    "code": "meppar1",
+    "name": "Meek's Pygmy-Parrot",
+    "sciName": "Micropsitta meeki",
+    "license": "CC BY-NC 4.0",
+    "key": "WWlFbWdZCC4v1kST",
+    "author": "John C. Mittermeier",
+    "downloadedAt": "2026-08-27T18:36:22.372Z"
   },
   {
-    "code": "yebbru1",
-    "name": "Black-fronted Brushfinch",
-    "sciName": "Atlapetes nigrifrons",
-    "license": "cc-by-nc",
-    "key": "261422778",
-    "author": "Ryan Shaw",
-    "downloadedAt": "2026-03-16T21:36:33.713Z"
+    "code": "lython1",
+    "name": "Lyre-tailed Honeyguide",
+    "sciName": "Melichneutes robustus",
+    "license": "CC BY-NC 4.0",
+    "key": "SiaQxZPY3PHOhBaw",
+    "author": "Jacob C. Cooper",
+    "downloadedAt": "2026-08-27T18:36:22.198Z"
   },
   {
-    "code": "whegrs2",
-    "name": "White-eared Ground-Sparrow",
-    "sciName": "Melozone leucotis",
-    "license": "cc-by-nc",
-    "key": "468362872",
-    "author": "Liam Wolff",
-    "downloadedAt": "2026-03-16T21:36:33.375Z"
+    "code": "vardwk8",
+    "name": "New Ireland Dwarf-Kingfisher",
+    "sciName": "Ceyx mulcatus",
+    "license": "CC BY-NC 4.0",
+    "key": "kRO787qQZbz9oV2o",
+    "author": "Casper (Philip) Leygraaf",
+    "downloadedAt": "2026-08-27T18:36:22.040Z"
   },
   {
-    "code": "pecspa3",
-    "name": "Pectoral Sparrow",
-    "sciName": "Arremon taciturnus",
-    "license": "cc-by-nc",
-    "key": "483694509",
-    "author": "Antonino Gonçalves Medina",
-    "downloadedAt": "2026-03-16T21:36:32.848Z"
+    "code": "vardwk7",
+    "name": "Manus Dwarf-Kingfisher",
+    "sciName": "Ceyx dispar",
+    "license": "CC BY 4.0",
+    "key": "QF0PIuER0Nz09P4V",
+    "author": "Barry Reed",
+    "downloadedAt": "2026-08-27T18:36:21.866Z"
   },
   {
-    "code": "pecspa2",
-    "name": "Yellow-mandibled Sparrow",
-    "sciName": "Arremon axillaris",
-    "license": "cc0",
-    "key": "345458669",
-    "author": "Dario Taraborelli",
-    "downloadedAt": "2026-03-16T21:36:32.578Z"
+    "code": "bishao1",
+    "name": "Bismarck Boobook",
+    "sciName": "Ninox variegata",
+    "license": "CC BY-NC 4.0",
+    "key": "pkoW2sAc3IeOwjJ6",
+    "author": "Robert Tizard",
+    "downloadedAt": "2026-08-27T18:36:21.702Z"
   }
 ]

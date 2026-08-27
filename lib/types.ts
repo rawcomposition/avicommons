@@ -26,7 +26,7 @@ export type Crop = {
 export type ImgSource = "ebird" | "inat" | "wikipedia" | "flickr";
 export const ImgSourceLabel: Record<ImgSource, string> = {
   inat: "iNaturalist",
-  ebird: "eBird",
+  ebird: "Macaulay Library",
   wikipedia: "Wikipedia",
   flickr: "Flickr",
 };
