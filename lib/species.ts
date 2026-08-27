@@ -223,22 +223,36 @@ type MLAsset = {
   ebirdChecklistId: string;
 };
 
+const ML_LICENSE_MAP: Record<string, { license: License; licenseVer: string }> = {
+  LICENSE5: { license: "cc-by", licenseVer: "4.0" },
+  LICENSE8: { license: "cc-by-nc", licenseVer: "4.0" },
+  LICENSE9: { license: "cc-by-sa", licenseVer: "4.0" },
+  LICENSE10: { license: "cc0", licenseVer: "1.0" },
+};
+
 export async function getSourceInfo(source: string, sourceId: string | undefined, iNatObsId: string | undefined) {
   if (!sourceId && !iNatObsId) throw new Error("sourceId or iNatObsId is required");
 
   switch (source) {
     case "ebird": {
-      const url = `https://ebird.org/ml-search-api/asset-info?assetId=${sourceId}&taxaLocale=en`;
+      const assetId = (sourceId as string).replace("ML", "");
+      const url = `https://ebird.org/ml-search-api/v2/search?assetId=${assetId}&taxaLocale=en`;
       const request = await fetch(url, {
         headers: {
           "User-Agent": "Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)",
         },
       });
+      if (!request.ok) throw new Error(`Failed to fetch ML asset ${sourceId}: HTTP ${request.status}`);
       const response: MLAsset[] = await request.json();
       const asset = response[0];
+      if (!asset) throw new Error(`No ML asset found for ${sourceId}`);
+
+      const mlLicense = ML_LICENSE_MAP[asset.licenseId];
 
       return {
         author: asset.userDisplayName,
+        license: mlLicense?.license,
+        licenseVer: mlLicense?.licenseVer,
       };
     }
     case "inat": {
