@@ -152,7 +152,11 @@ export default function SpeciesList({
                     />
                   </div>
                 ) : (
-                  <div className="aspect-[4/3] flex items-center text-gray-500 text-sm justify-center w-[100px] rounded-md bg-gray-200">
+                  <div
+                    className={`aspect-[4/3] flex items-center text-sm justify-center w-[100px] rounded-md ${
+                      species.crop ? "bg-amber-100 text-amber-700" : "bg-gray-200 text-gray-500"
+                    }`}
+                  >
                     {!species.crop ? "No Image" : "Pending"}
                   </div>
                 )}
@@ -193,7 +197,7 @@ export default function SpeciesList({
                       </Link>
                       <Link
                         className="text-sky-600 hover:text-sky-700 font-semibold"
-                        href={`https://media.ebird.org/catalog?sort=rating_rank_desc&view=grid&licenseId=li5,li8,li9,li10&taxonCode=${species._id}`}
+                        href={`https://media.ebird.org/catalog?sort=rating_rank_desc&mediaType=photo&licenseId=li5,li8,li9,li10&taxonCode=${species._id}`}
                         target="_blank"
                       >
                         eBird
