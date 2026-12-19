@@ -1,25 +1,25 @@
 {
   "total": 11201,
-  "withImg": 10215,
-  "percent": "91.2%",
+  "withImg": 10224,
+  "percent": "91.3%",
   "license": [
     {
       "id": "cc0",
       "label": "CC0",
-      "count": 807,
+      "count": 808,
       "percent": "7.2%"
     },
     {
       "id": "cc-by",
       "label": "CC BY",
-      "count": 933,
+      "count": 934,
       "percent": "8.3%"
     },
     {
       "id": "cc-by-nc",
       "label": "CC BY-NC",
-      "count": 7450,
-      "percent": "66.5%"
+      "count": 7456,
+      "percent": "66.6%"
     },
     {
       "id": "cc-by-sa",
@@ -30,7 +30,7 @@
     {
       "id": "cc-by-nc-sa",
       "label": "CC BY-NC-SA",
-      "count": 143,
+      "count": 144,
       "percent": "1.3%"
     }
   ],
@@ -38,8 +38,8 @@
     {
       "id": "inat",
       "label": "iNaturalist",
-      "count": 9096,
-      "percent": "81.2%"
+      "count": 9101,
+      "percent": "81.3%"
     },
     {
       "id": "wikipedia",
@@ -50,7 +50,7 @@
     {
       "id": "ebird",
       "label": "Macaulay Library",
-      "count": 57,
+      "count": 61,
       "percent": "0.5%"
     },
     {
