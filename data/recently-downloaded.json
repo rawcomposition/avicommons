@@ -70,5 +70,41 @@
     "key": "PEr026vLet6Yk3ww",
     "author": "Eitan Cohen",
     "downloadedAt": "2026-12-19T22:13:21.607Z"
+  },
+  {
+    "code": "satori1",
+    "name": "Sao Tome Oriole",
+    "sciName": "Oriolus crassirostris",
+    "license": "cc-by-nc",
+    "key": "601960862",
+    "author": "Niall Perrins",
+    "downloadedAt": "2026-12-19T22:13:21.417Z"
+  },
+  {
+    "code": "masflo6",
+    "name": "Whistling Masked Flowerpiercer",
+    "sciName": "Diglossa melanopis",
+    "license": "CC BY-NC 4.0",
+    "key": "Y2coGEeo2NtvLU3V",
+    "author": "Jason Leifester",
+    "downloadedAt": "2026-12-19T21:55:59.744Z"
+  },
+  {
+    "code": "masflo7",
+    "name": "Warbling Masked Flowerpiercer",
+    "sciName": "Diglossa cyanea",
+    "license": "CC BY-NC 4.0",
+    "key": "u8hPYbPRkJ2t111K",
+    "author": "Jorge Claudio Schlemmer",
+    "downloadedAt": "2026-12-19T21:55:59.666Z"
+  },
+  {
+    "code": "mouwhe14",
+    "name": "Mourning Wheatear",
+    "sciName": "Oenanthe lugens",
+    "license": "CC BY-NC 4.0",
+    "key": "oSdTofPxeKmAjcH0",
+    "author": "Christoph Moning",
+    "downloadedAt": "2026-12-19T21:55:59.586Z"
   }
 ]

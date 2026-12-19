@@ -42,7 +42,7 @@ export default async function handler(req: NextApiRequest, res: NextApiResponse<
         "latestNomenclature",
       ])
         .sort({ downloadedAt: -1 })
-        .limit(8)
+        .limit(12)
         .lean(),
       Species.countDocuments({ taxonVersions: version }),
     ]);
