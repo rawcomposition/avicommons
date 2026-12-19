@@ -1,31 +1,31 @@
 {
-  "total": 11167,
-  "withImg": 10185,
-  "percent": "91.2%",
+  "total": 11201,
+  "withImg": 10159,
+  "percent": "90.7%",
   "license": [
     {
       "id": "cc0",
       "label": "CC0",
-      "count": 806,
+      "count": 803,
       "percent": "7.2%"
     },
     {
       "id": "cc-by",
       "label": "CC BY",
-      "count": 933,
-      "percent": "8.4%"
+      "count": 929,
+      "percent": "8.3%"
     },
     {
       "id": "cc-by-nc",
       "label": "CC BY-NC",
-      "count": 7422,
-      "percent": "66.5%"
+      "count": 7405,
+      "percent": "66.1%"
     },
     {
       "id": "cc-by-sa",
       "label": "CC BY-SA",
-      "count": 881,
-      "percent": "7.9%"
+      "count": 879,
+      "percent": "7.8%"
     },
     {
       "id": "cc-by-nc-sa",
@@ -38,13 +38,13 @@
     {
       "id": "inat",
       "label": "iNaturalist",
-      "count": 9105,
-      "percent": "81.5%"
+      "count": 9082,
+      "percent": "81.1%"
     },
     {
       "id": "wikipedia",
       "label": "Wikipedia",
-      "count": 1018,
+      "count": 1015,
       "percent": "9.1%"
     },
     {
@@ -64,6 +64,7 @@
     "2022",
     "2023",
     "2024",
-    "2025"
+    "2025",
+    "2026"
   ]
 }

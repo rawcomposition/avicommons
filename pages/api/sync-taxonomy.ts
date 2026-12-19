@@ -5,8 +5,8 @@ import fs from "fs";
 import path from "path";
 
 // NOTE: This script is intended to be run sequentially. Syncing older versions will cause inaccurate results.
-const VERSION = 2025;
-const DRY_RUN = false;
+const VERSION = 2026;
+const DRY_RUN = true;
 
 const sanitizeComName = (comName: string) => {
   // Remove trailing hyphens which sometimes appear in older taxonomies
